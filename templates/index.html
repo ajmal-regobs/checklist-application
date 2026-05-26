@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Checklist App</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>My Checklists</h1>
+      <button id="new-checklist-btn" class="btn btn-primary">+ New Checklist</button>
+    </header>
+
+    <!-- New checklist form -->
+    <div id="new-checklist-form" class="card hidden">
+      <input id="new-checklist-title" type="text" placeholder="Checklist title..." maxlength="255" />
+      <div class="form-actions">
+        <button id="save-checklist-btn" class="btn btn-primary">Create</button>
+        <button id="cancel-checklist-btn" class="btn btn-ghost">Cancel</button>
+      </div>
+    </div>
+
+    <!-- Checklist list -->
+    <div id="checklists-container"></div>
+
+    <!-- Detail panel -->
+    <div id="detail-panel" class="hidden">
+      <div class="detail-header">
+        <button id="back-btn" class="btn btn-ghost">← Back</button>
+        <h2 id="detail-title"></h2>
+        <button id="delete-checklist-btn" class="btn btn-danger">Delete</button>
+      </div>
+      <div id="add-item-row">
+        <input id="new-item-text" type="text" placeholder="Add a new item..." maxlength="500" />
+        <button id="add-item-btn" class="btn btn-primary">Add</button>
+      </div>
+      <ul id="items-list"></ul>
+    </div>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
